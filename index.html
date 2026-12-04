@@ -73,7 +73,7 @@
             --silver-7: #666666;
             --primary-gold: #E8E8E8;
             --dark-gold: #8A8A8A;
-            --bg-dark: #0f172a;
+            --bg-dark: #2e3858;
             --card-bg: rgba(255, 255, 255, 0.05);
             --border-color: rgba(220, 220, 220, 0.42);
             --text-light: #f8fafc;
@@ -90,7 +90,7 @@
         }
 
         body {
-            background-color: #020617;
+            background-color: #1f2745;
             color: var(--text-light);
             font-family: 'Kantumruy Pro', sans-serif;
             display: flex;
@@ -167,7 +167,7 @@
             max-width: 430px;
             height: 92vh;
             max-height: 860px;
-            background: linear-gradient(#2b265c, rgba(15, 23, 42, 0.6)), url('backgrund/IMG_1005.jpg');
+            background: linear-gradient(#3a4668, rgba(46,56,88, 0.6)), url('backgrund/IMG_1005.jpg');
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
             border: 1px solid var(--border-color);
@@ -220,7 +220,7 @@
         .invitation-card {
             border: 3px solid transparent !important;
             background:
-                linear-gradient(#2b265c, rgba(15, 23, 42, 0.6)) padding-box,
+                linear-gradient(#3a4668, rgba(46,56,88, 0.6)) padding-box,
                 linear-gradient(135deg,
                     var(--silver-1) 0%,
                     var(--silver-3) 14%,
@@ -278,7 +278,7 @@
         }
 
         .icon-btn {
-            background: rgba(212, 175, 55, 0.2); 
+            background: rgba(205,185,148, 0.2); 
             border: 1px solid var(--primary-gold); 
             color: var(--primary-gold); 
             border-radius: 20px;
@@ -299,7 +299,7 @@
             padding: 0;
         }
         .music-btn.playing { animation: pulse-glow 2s infinite; }
-        @keyframes pulse-glow { 0% { box-shadow: 0 0 0 0 rgba(220, 220, 220, 0.4); } 70% { box-shadow: 0 0 0 10px rgba(212, 175, 55, 0); } 100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); } }
+        @keyframes pulse-glow { 0% { box-shadow: 0 0 0 0 rgba(220, 220, 220, 0.4); } 70% { box-shadow: 0 0 0 10px rgba(205,185,148, 0); } 100% { box-shadow: 0 0 0 0 rgba(205,185,148, 0); } }
 
         /* Pages Management */
         .page {
@@ -318,7 +318,7 @@
         }
         
         #page1 {
-            background: linear-gradient(rgba(15, 23, 42, 0.65), rgba(15, 23, 42, 0.65)), url('backgrund/IMG_0987.jpg');
+            background: linear-gradient(rgba(46,56,88, 0.65), rgba(46,56,88, 0.65)), url('backgrund/IMG_0987.jpg');
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
@@ -404,7 +404,7 @@
             text-shadow: 0 2px 4px rgba(0,0,0,0.6);
         }
         .guest-name-box {
-            background: linear-gradient(135deg, #e6c875, #b8860b, #e6c875);
+            background: linear-gradient(135deg, #dccaa8, #a8957a, #dccaa8);
             border-radius: 50px;
             padding: 3px;
             width: 100%;
@@ -568,12 +568,12 @@
             font-family: 'Moul', cursive;
             font-size: 0.72rem;
             line-height: 1.5;
-            background: linear-gradient(180deg, #fff7c9 0%, #f5d96f 25%, #b8860b 48%, #ffeaa1 65%, #8a6508 100%);
+            background: linear-gradient(180deg, #f8f3ea 0%, #e3d3b6 25%, #a8957a 48%, #f1e6d0 65%, #7d6e58 100%);
             -webkit-background-clip: text;
             background-clip: text;
             -webkit-text-fill-color: transparent;
             color: transparent;
-            text-shadow: 0 0 6px rgba(212,175,55,.18);
+            text-shadow: 0 0 6px rgba(205,185,148,.18);
         }
 
         .couple-side-formal {
@@ -956,10 +956,10 @@
             height: clamp(220px, 47vh, 330px);
             border-radius: 18px;
             overflow: hidden;
-            background: #080b14;
+            background: #1f2745;
             border: 2px solid transparent;
             background-image:
-                linear-gradient(#080b14,#080b14),
+                linear-gradient(#1f2745,#1f2745),
                 linear-gradient(135deg,#fff,#aaa,#555,#eee,#888,#fff);
             background-origin: border-box;
             background-clip: padding-box,border-box;
@@ -972,7 +972,7 @@
             width: 100%;
             height: 100%;
             object-fit: contain;
-            background: #05070d;
+            background: #181f3a;
         }
         .memory-hero::after {
             content: "";
@@ -1029,7 +1029,7 @@
             border-radius: 10px;
             overflow: hidden;
             border: 1px solid rgba(255,255,255,.18);
-            background: #080b14;
+            background: #1f2745;
             cursor: pointer;
             opacity: .72;
             transition: .25s ease;
@@ -1126,7 +1126,7 @@
             padding: 0;
             border-radius: 18px;
             overflow: hidden;
-            background: #05070d;
+            background: #181f3a;
             border: 1px solid rgba(255,255,255,.22);
             box-shadow: 0 14px 30px rgba(0,0,0,.42), 0 0 20px rgba(255,255,255,.08);
             scroll-snap-align: start;
@@ -1292,20 +1292,20 @@
    Keeps the existing layout/card size and photo treatment.
    ========================================================= */
 :root {
-    --silver-1: #fff6cf;
-    --silver-2: #f4d878;
-    --silver-3: #d4af37;
-    --silver-4: #b8860b;
-    --silver-5: #8a6508;
-    --silver-6: #e2bf4f;
-    --silver-7: #6f5006;
-    --primary-gold: #d4af37;
-    --dark-gold: #8a6508;
-    --border-color: rgba(212, 175, 55, 0.48);
-    --text-light: #f7dc82;
-    --text-gold: #f4d878;
-    --glow-gold: rgba(212, 175, 55, 0.28);
-    --text-formal: #e8c85b;
+    --silver-1: #f8f3ea;
+    --silver-2: #e3d3b6;
+    --silver-3: #cdb994;
+    --silver-4: #a8957a;
+    --silver-5: #7d6e58;
+    --silver-6: #d6c4a2;
+    --silver-7: #5f5242;
+    --primary-gold: #cdb994;
+    --dark-gold: #7d6e58;
+    --border-color: rgba(205,185,148, 0.48);
+    --text-light: #e8dcc6;
+    --text-gold: #e3d3b6;
+    --glow-gold: rgba(205,185,148, 0.28);
+    --text-formal: #dccaa8;
 }
 
 /* Recolor regular text throughout the invitation to gold. */
@@ -1322,7 +1322,7 @@
 .invitation-card .event-name,
 .invitation-card .gallery-heading p,
 .invitation-card .gallery-tip {
-    color: #f4d878;
+    color: #e3d3b6;
 }
 
 /* Preserve the original metallic multi-tone typography, but in gold. */
@@ -1340,19 +1340,19 @@
 .wedding-date-front {
     background: linear-gradient(
         180deg,
-        #fff7c9 0%,
-        #f5d96f 16%,
-        #b8860b 34%,
-        #ffeaa1 50%,
-        #9c6f08 68%,
-        #f3d66b 84%,
-        #6f5006 100%
+        #f8f3ea 0%,
+        #e3d3b6 16%,
+        #a8957a 34%,
+        #f1e6d0 50%,
+        #9a876c 68%,
+        #e3d3b6 84%,
+        #5f5242 100%
     ) !important;
     -webkit-background-clip: text !important;
     background-clip: text !important;
     -webkit-text-fill-color: transparent !important;
     color: transparent !important;
-    text-shadow: 0 1px 8px rgba(212,175,55,0.22) !important;
+    text-shadow: 0 1px 8px rgba(205,185,148,0.22) !important;
 }
 
 /* Parents' names and special gold fields. */
@@ -1366,18 +1366,18 @@
 .guest-name {
     background: linear-gradient(
         90deg,
-        #6f5006 0%,
-        #9c6f08 18%,
-        #ffeaa1 38%,
-        #f6d975 52%,
-        #b8860b 70%,
-        #fff0ae 100%
+        #5f5242 0%,
+        #9a876c 18%,
+        #f1e6d0 38%,
+        #e3d3b6 52%,
+        #a8957a 70%,
+        #f1e6d0 100%
     ) !important;
     -webkit-background-clip: text !important;
     background-clip: text !important;
     -webkit-text-fill-color: transparent !important;
     color: transparent !important;
-    text-shadow: 0 0 7px rgba(212,175,55,.18) !important;
+    text-shadow: 0 0 7px rgba(205,185,148,.18) !important;
 }
 
 /* Gold borders/lines used around text and components. */
@@ -1386,7 +1386,7 @@
 .photo-frame,
 .bio-side img,
 .program-day-title {
-    border-color: #d4af37 !important;
+    border-color: #cdb994 !important;
 }
 
 .agenda-divider::before,
@@ -1394,11 +1394,11 @@
     background: linear-gradient(
         90deg,
         transparent,
-        #b8860b,
-        #fff0ad,
-        #d4af37,
-        #fff0ad,
-        #b8860b,
+        #a8957a,
+        #f1e6d0,
+        #cdb994,
+        #f1e6d0,
+        #a8957a,
         transparent
     ) !important;
 }
@@ -1407,19 +1407,19 @@
 .page1-logo {
     background: linear-gradient(
         180deg,
-        #fff7c9 0%,
-        #f5d96f 12%,
-        #b8860b 27%,
-        #ffeaa1 42%,
-        #d4af37 57%,
-        #8a6508 73%,
-        #f3d66b 88%,
-        #fff7c9 100%
+        #f8f3ea 0%,
+        #e3d3b6 12%,
+        #a8957a 27%,
+        #f1e6d0 42%,
+        #cdb994 57%,
+        #7d6e58 73%,
+        #e3d3b6 88%,
+        #f8f3ea 100%
     ) !important;
     filter:
-        drop-shadow(0 0 3px rgba(255,235,150,.95))
-        drop-shadow(0 0 9px rgba(212,175,55,.62))
-        drop-shadow(0 0 18px rgba(255,220,100,.28)) !important;
+        drop-shadow(0 0 3px rgba(240,230,210,.95))
+        drop-shadow(0 0 9px rgba(205,185,148,.62))
+        drop-shadow(0 0 18px rgba(225,210,180,.28)) !important;
 }
 
 .page1-logo::after {
@@ -1427,18 +1427,18 @@
         115deg,
         transparent 20%,
         rgba(255,255,255,0) 34%,
-        rgba(255,248,200,.95) 45%,
+        rgba(248,243,234,.95) 45%,
         rgba(255,255,255,0) 56%,
         transparent 76%
     ) !important;
 }
 
 .page1-logo-frame .corner {
-    border-color: #d4af37 !important;
+    border-color: #cdb994 !important;
 }
 
 .wax-seal-btn {
-    box-shadow: 0 0 25px rgba(212,175,55,.45), inset 0 2px 5px rgba(255,255,255,.35) !important;
+    box-shadow: 0 0 25px rgba(205,185,148,.45), inset 0 2px 5px rgba(255,255,255,.35) !important;
 }
 
 .wedding-date-front,
@@ -1446,12 +1446,12 @@
 .invitation-intro,
 .btn-secondary,
 .icon-btn {
-    color: #f4d878 !important;
+    color: #e3d3b6 !important;
 }
 
 .icon-btn {
-    background: rgba(212,175,55,0.18) !important;
-    border-color: #d4af37 !important;
+    background: rgba(205,185,148,0.18) !important;
+    border-color: #cdb994 !important;
 }
 
 
@@ -1467,37 +1467,37 @@
 .gallery-counter,
 .gallery-arrow,
 .memory-thumb.active {
-    color: #f4d878 !important;
+    color: #e3d3b6 !important;
 }
 
 .btn {
-    background: linear-gradient(135deg, #3a2a08, #6f5006) !important;
-    border: 1px solid #d4af37 !important;
-    box-shadow: 0 0 12px rgba(212,175,55,.18);
+    background: linear-gradient(135deg, #35302b, #5f5242) !important;
+    border: 1px solid #cdb994 !important;
+    box-shadow: 0 0 12px rgba(205,185,148,.18);
 }
 
 .btn-secondary {
-    background: rgba(212,175,55,.08) !important;
-    border-color: #d4af37 !important;
+    background: rgba(205,185,148,.08) !important;
+    border-color: #cdb994 !important;
 }
 
 .guest-name-inner {
     background: rgba(20, 14, 2, 0.9) !important;
-    border: 1px solid rgba(212,175,55,.35);
+    border: 1px solid rgba(205,185,148,.35);
 }
 
 .bio-side {
-    border-color: rgba(212,175,55,.38) !important;
+    border-color: rgba(205,185,148,.38) !important;
 }
 
 .gallery-counter,
 .gallery-arrow {
-    border-color: rgba(212,175,55,.55) !important;
+    border-color: rgba(205,185,148,.55) !important;
 }
 
 .memory-thumb.active {
-    border-color: #d4af37 !important;
-    box-shadow: 0 0 0 1px #8a6508, 0 0 14px rgba(212,175,55,.24) !important;
+    border-color: #cdb994 !important;
+    box-shadow: 0 0 0 1px #7d6e58, 0 0 14px rgba(205,185,148,.24) !important;
 }
 
 </style>
@@ -1838,11 +1838,11 @@
     font-family: 'Moul', cursive;
     font-size: 1.15rem;
     line-height: 1.7;
-    background: linear-gradient(180deg,#fff7c9 0%,#f5d96f 25%,#b8860b 48%,#ffeaa1 68%,#8a6508 100%);
+    background: linear-gradient(180deg,#f8f3ea 0%,#e3d3b6 25%,#a8957a 48%,#f1e6d0 68%,#7d6e58 100%);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
-    text-shadow: 0 0 12px rgba(212,175,55,.18);
+    text-shadow: 0 0 12px rgba(205,185,148,.18);
 }
 
 #page5 .final-page-line {
@@ -1851,7 +1851,7 @@
     justify-content: center;
     gap: 7px;
     margin: .2rem auto .35rem;
-    color: #f4d878;
+    color: #e3d3b6;
     font-size: .65rem;
 }
 
@@ -1860,11 +1860,11 @@
     content: "";
     width: 62px;
     height: 1px;
-    background: linear-gradient(90deg, transparent, #d4af37, #fff0ad, transparent);
+    background: linear-gradient(90deg, transparent, #cdb994, #f1e6d0, transparent);
 }
 
 #page5 .final-page-heading p {
-    color: #eadca9;
+    color: #e3d3b6;
     font-size: .68rem;
     line-height: 1.65;
     margin: 0 auto;
@@ -1875,13 +1875,13 @@
     position: relative;
     background:
         linear-gradient(145deg, rgba(255,255,255,.08), rgba(255,255,255,.025));
-    border: 1px solid rgba(212,175,55,.55);
+    border: 1px solid rgba(205,185,148,.55);
     border-radius: 18px;
     padding: 8px;
     box-shadow:
         0 14px 32px rgba(0,0,0,.38),
         inset 0 1px rgba(255,255,255,.12),
-        0 0 22px rgba(212,175,55,.08);
+        0 0 22px rgba(205,185,148,.08);
     margin-bottom: 12px;
 }
 
@@ -1890,7 +1890,7 @@
     height: 205px;
     border-radius: 13px;
     overflow: hidden;
-    background: #111827;
+    background: #232c4d;
     border: 1px solid rgba(255,255,255,.18);
 }
 
@@ -1931,10 +1931,10 @@
     align-items: center;
     justify-content: center;
     border-radius: 50%;
-    background: linear-gradient(145deg,#fff7c9,#d4af37,#8a6508);
+    background: linear-gradient(145deg,#f8f3ea,#cdb994,#7d6e58);
     color: #241b05;
     font-size: 1.05rem;
-    box-shadow: 0 0 14px rgba(212,175,55,.22);
+    box-shadow: 0 0 14px rgba(205,185,148,.22);
 }
 
 #page5 .location-text-final {
@@ -1944,12 +1944,12 @@
 
 #page5 .location-label-final {
     font-size: .62rem;
-    color: #d4af37;
+    color: #cdb994;
     margin-bottom: 1px;
 }
 
 #page5 .location-name-final {
-    color: #fff0ad;
+    color: #f1e6d0;
     font-family: 'Moul', cursive;
     font-size: .78rem;
     line-height: 1.6;
@@ -1969,8 +1969,8 @@
     padding: 10px 11px;
     border-radius: 12px;
     text-decoration: none;
-    color: #211904;
-    background: linear-gradient(135deg,#fff2a8 0%,#d4af37 48%,#a87808 100%);
+    color: #2a2520;
+    background: linear-gradient(135deg,#f1e6d0 0%,#cdb994 48%,#9a876c 100%);
     box-shadow: 0 7px 16px rgba(0,0,0,.28), inset 0 1px rgba(255,255,255,.55);
     transition: transform .22s ease, filter .22s ease;
 }
@@ -2032,14 +2032,14 @@
 #page5 .wedding-countdown-box {
     padding: 13px 12px 12px;
     margin-bottom: 12px;
-    border: 1px solid rgba(212,175,55,.62);
+    border: 1px solid rgba(205,185,148,.62);
     border-radius: 16px;
-    background: linear-gradient(145deg, rgba(55,42,16,.72), rgba(12,15,25,.88));
-    box-shadow: inset 0 1px rgba(255,255,255,.10), 0 8px 22px rgba(0,0,0,.28), 0 0 16px rgba(212,175,55,.10);
+    background: linear-gradient(145deg, rgba(48,44,50,.72), rgba(12,15,25,.88));
+    box-shadow: inset 0 1px rgba(255,255,255,.10), 0 8px 22px rgba(0,0,0,.28), 0 0 16px rgba(205,185,148,.10);
 }
 #page5 .countdown-subtitle {
     margin: -2px 0 10px;
-    color: #f4d878;
+    color: #e3d3b6;
     font-size: .72rem;
 }
 #page5 .wedding-countdown {
@@ -2060,18 +2060,18 @@
 }
 #page5 .countdown-number {
     display: block;
-    color: #fff0ae;
+    color: #f1e6d0;
     font-family: 'Playfair Display', serif;
     font-size: 1.42rem;
     font-weight: 800;
     line-height: 1.2;
     font-variant-numeric: tabular-nums;
-    text-shadow: 0 0 10px rgba(212,175,55,.22);
+    text-shadow: 0 0 10px rgba(205,185,148,.22);
 }
 #page5 .countdown-unit small {
     display: block;
     margin-top: 4px;
-    color: #eadca9;
+    color: #e3d3b6;
     font-size: .66rem;
 }
 #page5 .countdown-date-note {
@@ -2082,7 +2082,7 @@
 }
 #page5 .countdown-finished {
     margin-top: 7px;
-    color: #fff0ae;
+    color: #f1e6d0;
     font-size: .75rem;
     font-weight: 700;
     line-height: 1.6;
@@ -2103,7 +2103,7 @@
     border: 1px solid rgba(255,226,142,.72);
     border-radius: 18px;
     background: linear-gradient(160deg,rgba(255,255,255,.13),rgba(0,0,0,.26));
-    box-shadow: inset 0 1px rgba(255,255,255,.16), 0 10px 26px rgba(0,0,0,.32), 0 0 18px rgba(212,175,55,.12);
+    box-shadow: inset 0 1px rgba(255,255,255,.16), 0 10px 26px rgba(0,0,0,.32), 0 0 18px rgba(205,185,148,.12);
 }
 #page5 .digital-gift-box .qr-full-image {
     width: 100%;
@@ -2113,7 +2113,7 @@
     padding: 0;
     margin: 0 auto;
     overflow: hidden;
-    border: 1px solid rgba(212,175,55,.62);
+    border: 1px solid rgba(205,185,148,.62);
     border-radius: 13px;
     background: #f5f5f5;
     box-shadow: 0 5px 16px rgba(0,0,0,.24);
@@ -2127,7 +2127,7 @@
 }
 #page5 .digital-gift-box .qr-full-card .gift-scan-hint {
     margin: 10px 0 0;
-    color: #fff0bb;
+    color: #f1e6d0;
     font-size: .7rem;
     line-height: 1.65;
     text-align: center;
@@ -2139,7 +2139,7 @@
 /* CSS Styling */
 .digital-gift-box {
     background: linear-gradient(135deg, rgba(20, 20, 20, 0.95), rgba(40, 40, 40, 0.95));
-    border: 1px solid rgba(212, 175, 55, 0.3);
+    border: 1px solid rgba(205,185,148, 0.3);
     border-radius: 16px;
     padding: 25px 20px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
@@ -2148,7 +2148,7 @@
 .digital-gift-box .section-title {
     text-align: center;
     font-size: 1.2rem;
-    color: var(--text-gold, #d4af37);
+    color: var(--text-gold, #cdb994);
     margin-bottom: 20px;
     font-weight: bold;
 }
@@ -2162,7 +2162,7 @@
 
 .digital-gift-box .qr-item {
     background: rgba(255, 255, 255, 0.03);
-    border: 1px solid rgba(212, 175, 55, 0.15);
+    border: 1px solid rgba(205,185,148, 0.15);
     border-radius: 14px;
     padding: 18px;
     text-align: center;
@@ -2172,8 +2172,8 @@
 
 .digital-gift-box .qr-item:hover {
     transform: translateY(-5px);
-    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.2);
-    border-color: rgba(212, 175, 55, 0.4);
+    box-shadow: 0 8px 20px rgba(205,185,148, 0.2);
+    border-color: rgba(205,185,148, 0.4);
 }
 
 .digital-gift-box .qr-image-wrapper {
@@ -2200,7 +2200,7 @@
     bottom: 0;
     left: 0;
     width: 100%;
-    background: rgba(212, 175, 55, 0.95);
+    background: rgba(205,185,148, 0.95);
     color: #111;
     border: none;
     padding: 6px 0;
@@ -2230,7 +2230,7 @@
     display: inline-block;
     font-size: 0.75rem;
     color: #111;
-    background: var(--text-gold, #d4af37);
+    background: var(--text-gold, #cdb994);
     padding: 2px 8px;
     border-radius: 10px;
     font-weight: bold;
@@ -2239,7 +2239,7 @@
 
 .digital-gift-box .account-name {
     font-size: 0.8rem;
-    color: var(--text-gold, #d4af37);
+    color: var(--text-gold, #cdb994);
     font-weight: 600;
     margin: 0 0 3px 0;
     white-space: nowrap;
@@ -2263,7 +2263,7 @@
 }
 #page5 .location-map-btn-final {
     color: #ffffff !important;
-    background: linear-gradient(135deg, #263449 0%, #111827 100%) !important;
+    background: linear-gradient(135deg, #46527a 0%, #232c4d 100%) !important;
     border: 1px solid rgba(255,255,255,0.7) !important;
 }
 #page5 .location-map-btn-final strong,
@@ -2280,8 +2280,8 @@
     align-items: center;
     padding: 12px 10px 10px;
     border-radius: 14px;
-    background: radial-gradient(circle at top, rgba(212,175,55,.16), rgba(10,15,27,.72) 70%);
-    border: 1px solid rgba(212,175,55,.32);
+    background: radial-gradient(circle at top, rgba(205,185,148,.16), rgba(10,15,27,.72) 70%);
+    border: 1px solid rgba(205,185,148,.32);
 }
 #page5 .map-qr-caption {
     color: #f8e8a6;
@@ -2295,8 +2295,8 @@
     height: 174px;
     padding: 8px;
     border-radius: 15px;
-    background: linear-gradient(145deg,#fff9dc,#d4af37,#fff);
-    box-shadow: 0 8px 22px rgba(0,0,0,.35), 0 0 20px rgba(212,175,55,.22);
+    background: linear-gradient(145deg,#f8f3ea,#cdb994,#fff);
+    box-shadow: 0 8px 22px rgba(0,0,0,.35), 0 0 20px rgba(205,185,148,.22);
 }
 #page5 .map-qr-frame img {
     display: block;
@@ -2309,7 +2309,7 @@
 }
 #page5 .map-qr-hint {
     margin-top: 8px;
-    color: #fff0bb;
+    color: #f1e6d0;
     font-size: .66rem;
     text-align: center;
     line-height: 1.6;
@@ -2317,8 +2317,8 @@
 #page5 .digital-gift-box {
     margin-top: 10px;
     padding: 14px 10px 12px;
-    background: linear-gradient(145deg,rgba(23,24,34,.97),rgba(54,42,20,.88));
-    border: 1px solid rgba(212,175,55,.62);
+    background: linear-gradient(145deg,rgba(23,24,34,.97),rgba(48,44,50,.88));
+    border: 1px solid rgba(205,185,148,.62);
     box-shadow: 0 12px 28px rgba(0,0,0,.34), inset 0 1px rgba(255,255,255,.1);
 }
 #page5 .digital-gift-box .section-title {
@@ -2357,8 +2357,8 @@
 #page5 .digital-gift-box .bank-badge {
     margin-bottom: 8px;
     padding: 3px 10px;
-    color: #211904;
-    background: linear-gradient(135deg,#fff3bd,#d4af37,#fff0a8);
+    color: #2a2520;
+    background: linear-gradient(135deg,#f1e6d0,#cdb994,#f1e6d0);
 }
 #page5 .digital-gift-box .qr-image-wrapper {
     width: min(100%, 250px);
@@ -2366,7 +2366,7 @@
     aspect-ratio: 1;
     padding: 5px;
     margin: 0 auto 8px;
-    border: 1px solid rgba(212,175,55,.5);
+    border: 1px solid rgba(205,185,148,.5);
     border-radius: 10px;
     background: #fff;
 }
@@ -2377,7 +2377,7 @@
     min-height: 38px;
 }
 #page5 .digital-gift-box .account-name {
-    color: #ffedaf;
+    color: #f1e6d0;
     font-size: .88rem;
     white-space: normal;
     overflow-wrap: anywhere;
@@ -2408,15 +2408,15 @@
     opacity: 1;
     transform: none;
     border-radius: 8px;
-    color: #211904;
-    background: linear-gradient(135deg,#fff2a8,#d4af37,#a87808);
+    color: #2a2520;
+    background: linear-gradient(135deg,#f1e6d0,#cdb994,#9a876c);
     font-family: 'Kantumruy Pro',sans-serif;
     font-size: .76rem;
     font-weight: 700;
     justify-content: center;
 }
 #page5 .digital-gift-box .download-btn:hover {
-    background: linear-gradient(135deg,#fff8d7,#f0d46c,#c39420);
+    background: linear-gradient(135deg,#f8f3ea,#e3d3b6,#a8957a);
 }
 @media (max-width: 380px) {
     #page5 .map-qr-frame { width: 158px; height: 158px; }
@@ -2433,7 +2433,7 @@
 #page5 .digital-gift-box .qr-image-wrapper.qr-full-image {
     width: 100%; max-width: 325px; height: auto;
     aspect-ratio: 761 / 960; padding: 0; margin: 0 auto;
-    border: 1px solid rgba(212,175,55,.62); border-radius: 13px;
+    border: 1px solid rgba(205,185,148,.62); border-radius: 13px;
     overflow: hidden; background: #f5f5f5;
 }
 #page5 .digital-gift-box .qr-image-wrapper.qr-full-image img {
@@ -2441,7 +2441,7 @@
     object-fit: contain; object-position: center;
 }
 #page5 .digital-gift-box .qr-full-card .gift-scan-hint {
-    margin: 10px 0 0; color: #fff0bb; font-size: .7rem;
+    margin: 10px 0 0; color: #f1e6d0; font-size: .7rem;
     line-height: 1.65; text-align: center;
 }
 #page5 .digital-gift-box .qr-full-card .download-btn { margin-top: 10px; }
